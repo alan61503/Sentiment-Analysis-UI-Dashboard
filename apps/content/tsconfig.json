@@ -1,0 +1,10 @@
+{
+  "extends": "ts-config/tsconfig.base",
+  "compilerOptions": {
+    "jsx": "react-jsx",
+    "moduleResolution": "bundler",
+    "esModuleInterop": true,
+    "allowSyntheticDefaultImports": true
+  },
+  "include": ["**/*.ts", "**/*.tsx", "global.d.ts"]
+}
